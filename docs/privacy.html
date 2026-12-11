@@ -43,11 +43,12 @@
     <div class="card prose">
 
       <h2>Política de Privacidad</h2>
-      <span class="updated">Última actualización: 1 de abril de 2026</span>
+      <span class="updated">Última actualización: 11 de diciembre de 2026</span>
 
       <p>
         Esta Política de Privacidad describe cómo <strong>Notas PAU</strong>
-        («la aplicación», «nosotros») trata la información cuando usas nuestra app de iOS.
+        («la aplicación», «nosotros») trata la información cuando usas nuestra app
+        para iOS y Android.
       </p>
 
       <h3>1. Datos que NO recopilamos</h3>
@@ -56,72 +57,109 @@
         <li>Nombre, apellidos ni dirección de correo electrónico</li>
         <li>Número de teléfono</li>
         <li>Contraseñas</li>
-        <li>Datos de localización</li>
+        <li>Datos de localización precisa</li>
         <li>Contactos ni fotos</li>
       </ul>
 
       <h3>2. Datos que sí se utilizan</h3>
 
-      <h3>2.1 Autenticación anónima (Firebase)</h3>
+      <h3>2.1 Tu nota, favoritos y preferencias</h3>
       <p>
-        La app usa <strong>Firebase Anonymous Authentication</strong> de Google para
-        identificar tu sesión de forma técnica, sin asociarla a ningún dato personal.
-        Este identificador anónimo se usa exclusivamente para cargar los datos de notas de
-        corte desde nuestra base de datos.
+        Tu nota de admisión, tu nota objetivo, los grados y universidades que guardas
+        en favoritos y tus preferencias se almacenan <strong>en tu
+        dispositivo</strong>. No los enviamos a nuestros servidores ni los compartimos con
+        terceros. Se borran al desinstalar la aplicación.
+      </p>
+      <p>
+        Si tienes activada la copia de seguridad de tu dispositivo (de Google en Android o
+        de iCloud en iOS), estos datos pueden incluirse en ella, dentro de tu propia cuenta,
+        y recuperarse al restaurarla. Nosotros no tenemos acceso a esa copia.
+      </p>
+      <p>
+        Las versiones anteriores de la app para iOS guardan una copia de los favoritos en
+        Firebase con un identificador anónimo (Firebase Authentication). Al actualizar, la
+        aplicación <strong>borra esa copia de nuestros servidores</strong> y la cuenta
+        anónima asociada.
       </p>
 
-      <h3>2.2 Base de datos de notas (Firebase Firestore)</h3>
+      <h3>2.2 Datos de notas de corte (Firebase Firestore)</h3>
       <p>
         Las notas de corte universitarias se almacenan en <strong>Firebase Firestore</strong>
-        (Google Cloud). Tu dispositivo descarga estos datos para mostrártelos.
-        No subimos ningún dato personal a esta base de datos.
+        (Google Cloud). Tu dispositivo solo descarga estos datos para mostrártelos;
+        no sube ningún dato personal.
       </p>
 
-      <h3>2.3 Favoritos y preferencias</h3>
+      <h3>2.3 Estadísticas de uso (Google Analytics for Firebase)</h3>
       <p>
-        Las carreras que guardas en favoritos y tus preferencias de filtro se almacenan
-        <strong>únicamente en tu dispositivo</strong> mediante el almacenamiento local del sistema.
-        Estos datos no se sincronizan con ningún servidor externo ni se comparten con terceros.
+        Para saber qué funciones se usan y mejorar la aplicación, registramos eventos de
+        uso (por ejemplo, pantallas visitadas, búsquedas con resultados o uso del
+        simulador) junto con un identificador de instancia de la aplicación, el modelo
+        del dispositivo y la versión del sistema. Estos datos no incluyen tu nombre ni
+        tus datos de contacto y no se usan para publicidad. También usamos
+        <strong>Firebase Remote Config</strong> para ajustar parámetros de la aplicación
+        (como la frecuencia de los anuncios) sin publicar una nueva versión.
       </p>
 
-      <h3>2.4 Publicidad (Google AdMob)</h3>
+      <h3>2.4 Publicidad (Unity LevelPlay)</h3>
       <p>
-        La versión gratuita muestra anuncios a través de <strong>Google AdMob</strong>.
-        Antes de mostrar anuncios personalizados, la app solicita tu permiso mediante el
-        <strong>diálogo de Transparencia en el Seguimiento de Apps (ATT)</strong> de Apple.
+        La versión gratuita muestra anuncios a través de <strong>Unity LevelPlay</strong>,
+        que elige en cada momento entre estas redes publicitarias:
+        <strong>Unity Ads</strong>, <strong>Google AdMob</strong> y
+        <strong>Meta Audience Network</strong>. Para mostrar y medir los anuncios, estas
+        empresas pueden tratar datos del dispositivo (modelo, sistema, idioma), la
+        dirección IP, la interacción con los anuncios y, según tus permisos y los
+        ajustes de tu dispositivo, el identificador de publicidad (IDFA en iOS, ID de publicidad en Android).
       </p>
       <ul>
-        <li>Si <strong>aceptas</strong>: AdMob puede usar el identificador de publicidad (IDFA) para mostrarte anuncios relevantes.</li>
-        <li>Si <strong>rechazas</strong>: solo se muestran anuncios contextuales no personalizados.</li>
+        <li>
+          <strong>Consentimiento (Espacio Económico Europeo y Reino Unido):</strong> antes
+          de cargar anuncios, la aplicación muestra el formulario de consentimiento de
+          Google (estándar IAB TCF) y transmite tu decisión a LevelPlay y a sus redes.
+          Puedes cambiarla cuando quieras en <strong>Mi perfil → Opciones de privacidad</strong>.
+        </li>
+        <li>
+          <strong>iOS:</strong> la aplicación te pide permiso con el diálogo de
+          Transparencia en el Seguimiento de Apps (ATT) de Apple. Puedes cambiarlo en
+          <strong>Ajustes → Privacidad y seguridad → Seguimiento</strong>.
+        </li>
+        <li>
+          <strong>Android:</strong> puedes restablecer o eliminar tu ID de publicidad en
+          los ajustes de Google de tu dispositivo.
+        </li>
+        <li>
+          Si no das tu consentimiento o no permites el seguimiento, seguirás viendo
+          anuncios, pero no personalizados.
+        </li>
       </ul>
       <p>
-        Puedes cambiar este permiso en cualquier momento desde
-        <strong>Ajustes → Privacidad y seguridad → Seguimiento</strong>.
-      </p>
-      <p>
-        Política de privacidad de Google AdMob:
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>
+        El vídeo con recompensa («Una hora sin anuncios») es opcional y solo se muestra
+        cuando lo pides.
       </p>
 
-      <h3>2.5 Compras dentro de la app (StoreKit)</h3>
+      <h3>2.5 Compras dentro de la app</h3>
       <p>
-        Las compras únicas se procesan a través de <strong>Apple App Store</strong>.
-        Nosotros no almacenamos ni tenemos acceso a tu información de pago.
-        Apple gestiona todo el proceso según sus propios términos y política de privacidad.
+        La compra única «Eliminar anuncios» se procesa a través de <strong>Apple App
+        Store</strong> o <strong>Google Play</strong>. Nosotros no almacenamos ni tenemos
+        acceso a tu información de pago.
       </p>
 
       <h3>3. Terceros y sus políticas</h3>
       <ul>
-        <li><strong>Google Firebase:</strong> <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
+        <li><strong>Google Firebase (Firestore, Analytics, Remote Config):</strong> <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
+        <li><strong>Unity (LevelPlay y Unity Ads):</strong> <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">unity.com/legal/game-player-and-app-user-privacy-policy</a></li>
         <li><strong>Google AdMob:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+        <li><strong>Meta Audience Network:</strong> <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">facebook.com/privacy/policy</a></li>
         <li><strong>Apple App Store:</strong> <a href="https://www.apple.com/legal/privacy/es/" target="_blank" rel="noopener">apple.com/legal/privacy</a></li>
+        <li><strong>Google Play:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
       </ul>
 
       <h3>4. Retención de datos</h3>
       <p>
-        Los datos técnicos anónimos generados por Firebase se retienen según la política
-        estándar de Google Firebase. Los favoritos almacenados localmente en tu dispositivo
-        pueden eliminarse en cualquier momento desinstalando la aplicación.
+        Los datos de tu dispositivo (nota, favoritos y preferencias) permanecen en él
+        hasta que desinstalas la aplicación (y en tu copia de seguridad, si la tienes
+        activada). Las estadísticas de uso se conservan según
+        la configuración de retención de Google Analytics. Los datos que traten las redes
+        publicitarias se rigen por sus propias políticas, enlazadas arriba.
       </p>
 
       <h3>5. Menores de edad</h3>
